@@ -111,7 +111,7 @@ sandbox-bench run --all -n 5
 
 Set API keys via environment variables:
 
-Set `BEAD_API_KEY` to run the bead provider. It uses the public E2B-compatible API at `bead.run` and the command and file operations documented at https://docs.bead.run/e2b-compatibility.
+Configure bead authentication to run the bead provider. It uses the public E2B-compatible API at `bead.run` and the command and file operations documented at https://docs.bead.run/e2b-compatibility.
 
 
 ```bash
