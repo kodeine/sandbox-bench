@@ -14,7 +14,7 @@ class BeadProvider(SandboxProvider):
     info = ProviderInfo(
         name="bead",
         description="Managed Linux microVM sandboxes for AI agents",
-        docs_url="https://docs.bead.run/e2b-compatibility",
+        docs_url="https://docs.bead.run/",
         pricing_url="https://bead.run/pricing.json",
         mcp_server=True,
         openapi_spec=True,
