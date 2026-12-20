@@ -81,7 +81,7 @@ pip install sandbox-bench
 # Or install from source
 git clone https://github.com/zkwentz/sandbox-bench.git
 cd sandbox-bench
-pip install -e ".[e2b,daytona,modal,bead]"
+pip install -e ".[e2b,daytona,modal]"
 
 # List available providers and suites
 sandbox-bench list
@@ -111,7 +111,7 @@ sandbox-bench run --all -n 5
 
 Set API keys via environment variables:
 
-Configure bead authentication to run the bead provider. It uses the public E2B-compatible API at `bead.run` and the command and file operations documented at https://docs.bead.run/e2b-compatibility.
+Configure bead authentication to run the bead provider. Install the bead SDK with `pip install -e ".[bead]"`.
 
 
 ```bash
